@@ -1,5 +1,6 @@
 # 💫 About Me:
-# Hi, I'm Sujal 👋<br><br>🚀 First-year engineering student passionate about<br>competitive programming, system design, and building real-world projects.<br><br>Currently building:<br><br>* ♟️ ChessAU — a chess engine project<br>* ⚡ AetherCP — a competitive programming productivity platform<br><br>Things I enjoy:<br><br>* Solving problems on Codeforces<br>* Building developer tools<br>* Exploring backend systems and algorithms<br>* Documenting my journey publicly<br><br>Tech Stack:<br><br>* C++<br>* Git & GitHub<br>* HTML/CSS/JavaScript<br>* Data Structures & Algorithms<br><br>Goals:<br><br>* Become a strong problem solver<br>* Build impactful products during college<br>* Contribute to open source<br>* Keep improving consistently every day<br><br>> “Build. Learn. Repeat.”<br>
+# "First-year engineering student passionate about competitive programming, system design, and building real-world projects like ChessAU and AetherCP. 🚀
+”<br>
 
 
 ## 🌐 Socials:
