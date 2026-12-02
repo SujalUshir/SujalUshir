@@ -1,6 +1,6 @@
 ## 💫 About Me
 
-First-year engineering student passionate about competitive programming, system design, and building real-world projects like ChessAU and AetherCP. 🚀
+Second year engineering student passionate about competitive programming, system design, and building real-world projects like ChessAU and AetherCP. 🚀
 
 ## 🌐 Socials
 
